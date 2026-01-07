@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Susu Segar Malang</title>
+    <!-- Open Graph -->
+    <meta property="og:title" content="Susu Segar Malang — Susu Sapi Murni" />
+    <meta property="og:description" content="Susu sapi murni, segar setiap hari dari peternakan Malang. Tanpa pengawet, siap antar." />
+    <meta property="og:image" content="/public/og-image.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sususegarmalang.example" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- GA4: replace MEASUREMENT_ID with your GA4 ID -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=MEASUREMENT_ID"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'MEASUREMENT_ID');
+    </script>
+
+    <!-- JSON-LD Product Schema (sample) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Susu Segar Malang - Susu Sapi Murni 1L",
+      "image": ["https://sususegarmalang.example/images/susu-1l.jpg"],
+      "description": "Susu sapi murni, diperah setiap pagi dari peternakan Malang. Tanpa pengawet.",
+      "sku": "SSM-1L",
+      "brand": {"@type": "Brand","name": "SusuSegar"},
+      "offers": {
+        "@type": "Offer",
+        "url": "https://sususegarmalang.example",
+        "priceCurrency": "IDR",
+        "price": "22000",
+        "availability": "https://schema.org/InStock"
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
